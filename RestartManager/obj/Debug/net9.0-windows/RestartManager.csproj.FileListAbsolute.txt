@@ -1,0 +1,14 @@
+E:\autorestart\RestartManager\bin\Debug\net9.0-windows\RestartManager.exe
+E:\autorestart\RestartManager\bin\Debug\net9.0-windows\RestartManager.deps.json
+E:\autorestart\RestartManager\bin\Debug\net9.0-windows\RestartManager.runtimeconfig.json
+E:\autorestart\RestartManager\bin\Debug\net9.0-windows\RestartManager.dll
+E:\autorestart\RestartManager\bin\Debug\net9.0-windows\RestartManager.pdb
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.GeneratedMSBuildEditorConfig.editorconfig
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.AssemblyInfoInputs.cache
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.AssemblyInfo.cs
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.csproj.CoreCompileInputs.cache
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.dll
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\refint\RestartManager.dll
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.pdb
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\RestartManager.genruntimeconfig.cache
+E:\autorestart\RestartManager\obj\Debug\net9.0-windows\ref\RestartManager.dll

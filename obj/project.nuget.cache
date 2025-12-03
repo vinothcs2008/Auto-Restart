@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q99nq2j9PJo=",
+  "success": false,
+  "projectFilePath": "E:\\autorestart\\RestartManager.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.NETCore.App.Runtime.win-x64 (= 9.0.11)' for 'net9.0-windows7.0'. PackageSourceMapping is enabled, the following source(s) were not considered: Microsoft Visual Studio Offline Packages, Package source.",
+      "projectPath": "E:\\autorestart\\RestartManager.csproj",
+      "filePath": "E:\\autorestart\\RestartManager.csproj",
+      "libraryId": "Microsoft.NETCore.App.Runtime.win-x64",
+      "targetGraphs": [
+        "net9.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.WindowsDesktop.App.Runtime.win-x64 (= 9.0.11)' for 'net9.0-windows7.0'. PackageSourceMapping is enabled, the following source(s) were not considered: Microsoft Visual Studio Offline Packages, Package source.",
+      "projectPath": "E:\\autorestart\\RestartManager.csproj",
+      "filePath": "E:\\autorestart\\RestartManager.csproj",
+      "libraryId": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+      "targetGraphs": [
+        "net9.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.AspNetCore.App.Runtime.win-x64 (= 9.0.11)' for 'net9.0-windows7.0'. PackageSourceMapping is enabled, the following source(s) were not considered: Microsoft Visual Studio Offline Packages, Package source.",
+      "projectPath": "E:\\autorestart\\RestartManager.csproj",
+      "filePath": "E:\\autorestart\\RestartManager.csproj",
+      "libraryId": "Microsoft.AspNetCore.App.Runtime.win-x64",
+      "targetGraphs": [
+        "net9.0-windows7.0"
+      ]
+    }
+  ]
+}
